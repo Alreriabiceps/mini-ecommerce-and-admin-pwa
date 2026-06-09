@@ -62,4 +62,4 @@ Product images must use direct HTTPS image URLs. Page links or search result lin
 
 ## PWA Approach
 
-The app includes a configured `public/manifest.json` for installability. `vite-plugin-pwa` generates a service worker during production builds so the main app shell can load again after the first visit, even when offline.
+The app includes a configured `public/manifest.json` with app name, theme color, display mode, and icons so the browser can install it as a PWA. `vite-plugin-pwa` generates and registers a service worker during production builds, then precaches the main HTML, CSS, JavaScript, icons, and fallback assets. After the first successful visit, the app shell can load again even when offline, while cart and product data remain available through `localStorage`.
