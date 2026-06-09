@@ -202,6 +202,7 @@ h3 {
 .cart-pill,
 .product-action button,
 .submit-button,
+.checkout-button,
 .secondary-button,
 .danger-button,
 .icon-button {
@@ -258,6 +259,7 @@ h3 {
 .cart-pill:hover,
 .product-action button:hover,
 .submit-button:hover,
+.checkout-button:hover,
 .secondary-button:hover,
 .danger-button:hover,
 .icon-button:hover {
@@ -268,6 +270,7 @@ h3 {
 .cart-pill:focus-visible,
 .product-action button:focus-visible,
 .submit-button:focus-visible,
+.checkout-button:focus-visible,
 .secondary-button:focus-visible,
 .danger-button:focus-visible,
 .icon-button:focus-visible,
@@ -582,6 +585,20 @@ input:focus-visible {
   font-size: 1.35rem;
 }
 
+.checkout-button {
+  width: 100%;
+  padding: 0.72rem 0.9rem;
+  color: #ffffff;
+  font-weight: 780;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  box-shadow: 0 12px 26px rgba(201, 109, 77, 0.18);
+}
+
+.checkout-button:hover {
+  background: #a8573e;
+}
+
 .admin-layout {
   padding-bottom: 2rem;
 }
@@ -834,6 +851,96 @@ input:focus-visible {
   gap: 0.75rem;
   padding-top: 1rem;
   border-top: 1px solid var(--border);
+}
+
+.receipt-panel {
+  width: min(100%, 520px);
+}
+
+.receipt-summary {
+  display: flex;
+  gap: 0.9rem;
+  align-items: center;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.receipt-summary svg {
+  color: var(--accent);
+}
+
+.receipt-summary strong,
+.receipt-summary span {
+  display: block;
+}
+
+.receipt-summary strong {
+  color: var(--primary-strong);
+  font-size: 1.45rem;
+}
+
+.receipt-summary span {
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.receipt-items {
+  display: grid;
+  gap: 0.75rem;
+  padding: 1rem 0;
+}
+
+.receipt-line {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.75rem;
+  align-items: center;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.receipt-line:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.receipt-line strong,
+.receipt-line span {
+  display: block;
+}
+
+.receipt-line strong {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.receipt-line span {
+  color: var(--muted);
+  font-size: 0.84rem;
+}
+
+.receipt-line > span {
+  color: var(--text);
+  font-weight: 800;
+}
+
+.receipt-total {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.receipt-total span {
+  color: var(--muted);
+}
+
+.receipt-total strong {
+  color: var(--primary-strong);
+  font-size: 1.25rem;
 }
 
 @container (max-width: 350px) {

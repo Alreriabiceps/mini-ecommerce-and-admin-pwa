@@ -28,10 +28,7 @@ const toProductForm = (product) => ({
 const isSupportedImageUrl = (value) => {
   try {
     const url = new URL(value, window.location.origin)
-    return (
-      url.protocol === 'https:' ||
-      (url.origin === window.location.origin && url.pathname.startsWith('/products/'))
-    )
+    return url.protocol === 'https:'
   } catch {
     return false
   }
